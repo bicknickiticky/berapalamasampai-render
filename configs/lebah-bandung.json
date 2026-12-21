@@ -1,0 +1,86 @@
+{
+ "animal": "bee",
+ "title": "MONAS - BANDUNG",
+ "subtitle": "116 km  •  lebah 24 km/jam",
+ "distance_km": 116,
+ "speed_kmh": 24,
+ "total_hours": 4.833,
+ "accent": [
+  240,
+  160,
+  50
+ ],
+ "dest_icon": "gedung_sate",
+ "dest_label": "BANDUNG",
+ "fuel_gauge": true,
+ "payoff": "4 JAM 50 MENIT*",
+ "payoff_sub": "*kalau nonstop. Nyatanya mampir terus.",
+ "waypoints": [
+  [
+   0.25,
+   "jam 1:12"
+  ],
+  [
+   0.5,
+   "jam 2:25"
+  ],
+  [
+   0.75,
+   "jam 3:37"
+  ]
+ ],
+ "flowers": [
+  [
+   880,
+   1180,
+   [
+    240,
+    110,
+    160
+   ]
+  ],
+  [
+   120,
+   1250,
+   [
+    170,
+    120,
+    240
+   ]
+  ]
+ ],
+ "duration": 38,
+ "vo": [
+  {
+   "text": "Lebah dari Monas ke Bandung, berapa lama? Tebak dulu.",
+   "start": 0.3,
+   "dur": 4.57
+  },
+  {
+   "text": "Jarak garis lurusnya sekitar seratus enam belas kilometer.",
+   "start": 6.02,
+   "dur": 3.77
+  },
+  {
+   "text": "Lebah kosong terbang sekitar dua puluh empat kilometer per jam.",
+   "start": 10.94,
+   "dur": 3.97
+  },
+  {
+   "text": "Hitungannya empat jam lima puluh menit. Kelihatan gampang, kan?",
+   "start": 16.06,
+   "dur": 4.17
+  },
+  {
+   "text": "Masalahnya, lebah normal cuma cari makan satu sampai tiga kilometer dari sarang.",
+   "start": 21.38,
+   "dur": 5.41
+  },
+  {
+   "text": "Jadi dia harus mampir isi bensin berkali-kali. Menurut kamu, sampai nggak?",
+   "start": 27.94,
+   "dur": 4.89
+  }
+ ],
+ "slug": "lebah-bandung"
+}

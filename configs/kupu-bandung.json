@@ -1,0 +1,85 @@
+{
+ "animal": "butterfly",
+ "title": "MONAS - BANDUNG",
+ "subtitle": "116 km  •  kupu-kupu 12 km/jam",
+ "distance_km": 116,
+ "speed_kmh": 12,
+ "total_hours": 9.667,
+ "accent": [
+  245,
+  130,
+  40
+ ],
+ "dest_icon": "gedung_sate",
+ "dest_label": "BANDUNG",
+ "payoff": "9 JAM 40 MENIT*",
+ "payoff_sub": "*nonstop. Aslinya lintas generasi!",
+ "waypoints": [
+  [
+   0.25,
+   "jam 2:25"
+  ],
+  [
+   0.5,
+   "jam 4:50"
+  ],
+  [
+   0.75,
+   "jam 7:15"
+  ]
+ ],
+ "flowers": [
+  [
+   880,
+   1180,
+   [
+    240,
+    110,
+    160
+   ]
+  ],
+  [
+   120,
+   1250,
+   [
+    250,
+    200,
+    60
+   ]
+  ]
+ ],
+ "duration": 38,
+ "vo": [
+  {
+   "text": "Kupu-kupu dari Monas ke Bandung, berapa lama? Tebak dulu.",
+   "start": 0.3,
+   "dur": 4.13
+  },
+  {
+   "text": "Jarak garis lurusnya seratus enam belas kilometer.",
+   "start": 5.58,
+   "dur": 3.61
+  },
+  {
+   "text": "Kupu-kupu monarch terbang santai sekitar dua belas kilometer per jam.",
+   "start": 10.34,
+   "dur": 5.45
+  },
+  {
+   "text": "Hitungannya sembilan jam empat puluh menit nonstop.",
+   "start": 16.94,
+   "dur": 4.09
+  },
+  {
+   "text": "Monarch aslinya migrasi ribuan kilometer, tapi lintas generasi.",
+   "start": 22.18,
+   "dur": 5.17
+  },
+  {
+   "text": "Jadi yang sampai Bandung bisa jadi cucunya. Percaya nggak?",
+   "start": 28.5,
+   "dur": 4.45
+  }
+ ],
+ "slug": "kupu-bandung"
+}

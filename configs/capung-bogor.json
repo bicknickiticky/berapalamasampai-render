@@ -1,0 +1,76 @@
+{
+ "animal": "dragonfly",
+ "title": "MONAS - BOGOR",
+ "subtitle": "55 km  •  capung santai 16 km/jam",
+ "distance_km": 55,
+ "speed_kmh": 16,
+ "total_hours": 3.438,
+ "accent": [
+  30,
+  150,
+  180
+ ],
+ "dest_label": "BOGOR",
+ "gate_label": "KEBUN RAYA",
+ "payoff": "3 JAM 26 MENIT",
+ "payoff_sub": "santai. Sprint-nya bisa 54 km/jam!",
+ "waypoints": [
+  [
+   0.3,
+   "jam 1:02"
+  ],
+  [
+   0.6,
+   "jam 2:04"
+  ],
+  [
+   0.85,
+   "jam 2:55"
+  ]
+ ],
+ "flowers": [
+  [
+   880,
+   1180,
+   [
+    120,
+    180,
+    240
+   ]
+  ]
+ ],
+ "duration": 38,
+ "vo": [
+  {
+   "text": "Capung dari Monas ke Bogor, berapa lama? Tebak dulu.",
+   "start": 0.3,
+   "dur": 4.17
+  },
+  {
+   "text": "Jaraknya sekitar lima puluh lima kilometer garis lurus.",
+   "start": 5.62,
+   "dur": 4.21
+  },
+  {
+   "text": "Capung santai terbang sekitar enam belas kilometer per jam.",
+   "start": 10.98,
+   "dur": 4.09
+  },
+  {
+   "text": "Hitungannya tiga jam dua puluh enam menit nonstop.",
+   "start": 16.22,
+   "dur": 3.53
+  },
+  {
+   "text": "Padahal capung bisa ngebut sampai lima puluh empat kilometer per jam.",
+   "start": 20.9,
+   "dur": 4.13
+  },
+  {
+   "text": "Tapi itu sprint, bukan buat perjalanan jauh. Kuat nggak menurut kamu?",
+   "start": 26.18,
+   "dur": 4.17
+  }
+ ],
+ "slug": "capung-bogor"
+}
